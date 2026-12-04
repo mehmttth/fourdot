@@ -2,7 +2,13 @@
 
 Fourdot Dijital Teknoloji Çözümleri için geliştirilen Türkçe ve İngilizce kurumsal web sitesi ve yönetim paneli. Ziyaretçiler hizmetleri ve referansları inceleyebiliyor, teklif isteyebiliyor ve açık pozisyonlara başvurabiliyor. Ekip, site içeriğini ve gelen başvuruları panelden yönetebiliyor.
 
-[Canlı demo · Türkçe](https://fourdot.up.railway.app) · [Live demo · English](https://fourdot.up.railway.app/en)
+## Ekran görüntüleri
+
+![Fourdot masaüstü ana sayfası ve Teklif Al butonu](assets/masaustu-anasayfa.jpg)
+
+| Hizmetler · Masaüstü | Hizmetler · Mobil |
+| --- | --- |
+| <img src="assets/masaustu-hizmetler.jpg" alt="Masaüstünde hizmet kategorileri ve yazılım hizmetleri" width="540"> | <img src="assets/mobil-hizmetler.jpg" alt="Mobilde hizmet kategorileri ve teklif butonu" width="210"> |
 
 ## Öne çıkan akışlar
 
